@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+    background-color: #e0e0e0;
+}
+.cs{
+    margin: 40px 0;
+    font-size: 35px;
+    color: #000;
+}
+section{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    gap: 30px;
+    flex-wrap: wrap
+}
+.card{
+    width: 130px;
+    padding: 25px;
+    box-shadow: 0 3px 5px #141313a1;
+    border: 1px solid #333;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card i{
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: black;
+}
+.card h2{
+    margin: 10px 0;
+    font-size: 30px;
+}
+.card p{
+    font-size: 12px;
+    color: #333;
+}
+.card button{
+    background: #111010;
+    color: white;
+    margin-top: 12px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.card button:hover{
+    background: #5b595f;
+
+}
+.card.tw{
+border-top: 5px solid #1DA1F2;
+}
+.card.tw i {
+  color: #1DA1F2;
+}
+
+.card.in {
+  border-top: 5px solid #C13584;
+}
+.card.in i {
+  background: linear-gradient(45deg, #feda75, #d62976, #962fbf);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.card.yo {
+  border-top: 5px solid #FF0000;
+}
+.card.yo i {
+  color: #FF0000;
+}
